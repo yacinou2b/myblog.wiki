@@ -1,6 +1,3 @@
----
-layout: post
-title:  "Actualité européenne 1"
 date:   2016-04-13 15:51:41
 tags:
 - Actualité européenne
