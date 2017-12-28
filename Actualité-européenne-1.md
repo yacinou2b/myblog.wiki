@@ -1,4 +1,3 @@
-date:   2016-04-13 15:51:41
 tags:
 - Actualité européenne
 - Environnement institutionnel européen
