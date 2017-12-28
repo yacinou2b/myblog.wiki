@@ -2,7 +2,7 @@
 ### Bilan de la collecte du RP 2016 
 * collecte par Internet du RP (**OMER**) : 46% des ménages et 54% des individus
 * OMER = Outil mutualisé pour l'enquête du recensement
-* [PDF de présentation](C:/Users/lenovo/Downloads/rae15-art2.pdf)
+* Plaquette de présentation : Généraliser et optimiser les modes de réponse et d'échange en ligne
 ---
 tags:
 - Actualité de l'Insee
