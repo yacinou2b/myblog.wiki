@@ -1,13 +1,4 @@
 ---
-layout: post
-title:  "Actualité européenne 2"
-date:   2016-04-13 15:51:41
-tags:
-- Actualité européenne
-- Actualité de l'Insee
-- Actualité du SSP
-- Qualité
----
 ## Seconde revue par les pairs menée par Eurostat
 
 * Insee, SSM pêche, SDES
@@ -39,3 +30,12 @@ tags:
 * un plan de 14 actions sorti en mars 2015, premier rapport en avril 2016
     * améliorer les modalités d'assurance sur la qualité en les formalisant
     * harmoniser les pratiques d'embargo  
+
+---
+tags:
+- Actualité européenne
+- Actualité de l'Insee
+- Actualité du SSP
+- Qualité
+---
+date:   2016-04-13 15:51:41
