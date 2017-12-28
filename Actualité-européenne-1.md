@@ -19,3 +19,5 @@ Tags:
 - Qualité
 - Sources administratives
 - Environnement juridique de la statistique
+---
+date:   2016-04-13 15:51:41
