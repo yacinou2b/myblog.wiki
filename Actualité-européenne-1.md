@@ -1,4 +1,4 @@
-tags:
+Tags:
 - Actualité européenne
 - Environnement institutionnel européen
 - Qualité
