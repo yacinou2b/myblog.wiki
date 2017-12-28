@@ -1,9 +1,3 @@
-Tags:
-- Actualité européenne
-- Environnement institutionnel européen
-- Qualité
-- Sources administratives
-- Environnement juridique de la statistique
 ---
 ## Nouveau cadre pour la statistique européenne (règlement 759/2015 modifiant le règlement 223/2009) :
 
@@ -17,3 +11,11 @@ Tags:
 * clarifier la coordination des INS et leur coopération avec les banques centrales
 * obliger les États-membres à rendre compte à la Commission Européenne tous les deux ans de la mise en oeuvre du CBP
     * la France y répondra en envoyant le rapport de l'ASP
+
+---
+Tags:
+- Actualité européenne
+- Environnement institutionnel européen
+- Qualité
+- Sources administratives
+- Environnement juridique de la statistique
