@@ -3,6 +3,7 @@
 * collecte par Internet du RP (**OMER**) : 46% des ménages et 54% des individus
 * OMER = Outil mutualisé pour l'enquête du recensement
 * Plaquette de présentation : Généraliser et optimiser les modes de réponse et d'échange en ligne
+  [My link](C:\Users\lenovo\Documents\principalat\OMER - RP.pdf "Plaquette de présentation : Généraliser et optimiser les modes de réponse et d'échange en ligne")
 ---
 tags:
 - Actualité de l'Insee
