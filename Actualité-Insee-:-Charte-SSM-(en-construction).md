@@ -5,11 +5,12 @@
         * adapter la politique de la ville
     * issu de **sources administratives** (DGFIP, CNAV, DNAF, CCMSA)
 
-*Les obligations spécifiques des SSM, liées à leur appartenance au SSP
+* Les obligations spécifiques des SSM, liées à leur appartenance au SSP
 
-*Les droits particuliers et les conditions d’exercice spécifiques des SSM
+* Les droits particuliers et les conditions d’exercice spécifiques des SSM
 
-*Le Rôle de l'ASP
+* Le Rôle de l'ASP
+
 ---
 tags:
 - Actualité de l'Insee
