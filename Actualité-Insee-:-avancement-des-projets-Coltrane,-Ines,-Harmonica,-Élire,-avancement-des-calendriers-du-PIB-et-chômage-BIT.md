@@ -6,8 +6,6 @@
     * taux de pauvreté en fin d'année n+1, par **micro-simulation** (**Ines**)
     * taux de chômage trimestriel 7 semaines après (-2 semaines)
 
-![enter image description here]({{ url }}/images/tableau.png)
-
 * réponse en ligne des entreprises (**Coltrane**, collecte transversale d'enquêtes)
     * y intégrer petit à petit toutes les enquêtes de l'Insee puis du SSP
 * CEI : centralisation de la prod
