@@ -1,7 +1,7 @@
 ---
 Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP en général et les SSM en particulier. La charte ici résumée permet de préciser les références communes aux SSM associées à leur appartenance au SSP. 
 
-1. Les missions des SSM
+**1. Les missions des SSM**
     * la production de statistiques publiques dans le cadre de la loi n° 51-711 du 7 juin 1951 qui sont diffusées à des 
       fins générales
     * la réalisation d'analyses et d'études, dans leur domaine de compétence
@@ -10,11 +10,11 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
     * l’harmonisation des nomenclatures et des concepts
     * la contribution aux statistiques internationales 
 
-2. Les obligations spécifiques des SSM, liées à leur appartenance au SSP
+**2. Les obligations spécifiques des SSM, liées à leur appartenance au SSP**
 
-* Les droits particuliers et les conditions d’exercice spécifiques des SSM
+**3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
 
-* Le Rôle de l'ASP
+**4. Le Rôle de l'ASP**
 
 ---
 tags:
