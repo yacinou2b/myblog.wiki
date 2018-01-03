@@ -10,6 +10,17 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
   * la contribution aux statistiques internationales 
 
 **2. Les obligations spécifiques des SSM, liées à leur appartenance au SSP**
+  * _Respect du code de bonnes pratiques de la statistique européenne (CoP)_
+     * l'indépendance sur toutes les étapes du développement, de la production et de la diffusion de statistiques par 
+       rapport à toutes les parties prenantes ( groupes d'intérêt, partis politiques, autorités et administrations 
+       nationales et européennes)
+     * l'adéquation des ressources des SSM au volume et à la nature des missions qui leur sont confiées
+     * l'engagement sur la qualité conduit les SSM à assurer en continu le contrôle de celle-ci par la mise en place de 
+       procédures idoines (garde-fous)
+     * la mise en place de procédures pour respecter le secret statistique
+     * l'impartialité et l'objectivité : professionnalisme, information non biaisée, transparence-vis à-vis des 
+       utilisateurs tous mis sur un pied d'égalité, transparence sur les méthodes, leurs modifications, les révisions, le 
+       calendrier etc.
 
 **3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
 
