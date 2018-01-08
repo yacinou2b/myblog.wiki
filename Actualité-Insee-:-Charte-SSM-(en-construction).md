@@ -48,6 +48,14 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
      * les SSM concernés sont MOA des statistiques européennes produites dans ce cadre et garantissent leur qualité
 
 **3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
+  * _Accès privilégiés aux données_
+    * données administratives, collectées par l'Insee ou un autre SSM, de personnes morales de droit privé
+    * à des fins exclusives d'établissement de statistiques
+    * avis du Comité du secret statistique pour validité permanente de la transmission 
+    * cette disposition allège la charge pesant sur les répondants en utilisant les données déjà recueillies par d'autres 
+      administrations
+    * SSM peuvent agréger plusieurs bases de données de différents types pour produire et diffuser en respectant le secret 
+      statistique
 
 **4. Le Rôle de l'ASP**
 
