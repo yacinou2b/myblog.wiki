@@ -22,6 +22,12 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
        utilisateurs tous mis sur un pied d'égalité, transparence sur les méthodes, leurs modifications, les révisions, le 
        calendrier etc.
 
+  * _Participation aux actions de coordination du SSP_
+     * Coordination assurée par l'Insee sur divers sujets d'intérêt commun à l'ensemble du SSP, de nature stratégique 
+       ou technique
+     * Liés à l'actualité législative (FR, UE, ONU), audits gestion RH, évolution d'outils de prod ou de diffsuon  
+       statistique
+
 **3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
 
 **4. Le Rôle de l'ASP**
