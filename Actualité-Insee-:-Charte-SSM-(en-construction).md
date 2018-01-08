@@ -15,8 +15,8 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
        rapport à toutes les parties prenantes ( groupes d'intérêt, partis politiques, autorités et administrations 
        nationales et européennes)
      * l'adéquation des ressources des SSM au volume et à la nature des missions qui leur sont confiées
-     * l'engagement sur la qualité conduit les SSM à assurer en continu le contrôle de celle-ci par la mise en place de 
-       procédures idoines (garde-fous)
+     * l'engagement sur la qualité conduit les SSM à assurer en continu le contrôle de celle-ci par la mise en place 
+       de procédures idoines (garde-fous)
      * la mise en place de procédures pour respecter le secret statistique
      * l'impartialité et l'objectivité : professionnalisme, information non biaisée, transparence-vis à-vis des 
        utilisateurs tous mis sur un pied d'égalité, transparence sur les méthodes, leurs modifications, les 
@@ -33,6 +33,19 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
      * SSM peuvent alimenter le site de l'insee (insee.fr)
      * Comité du programme statistique présidé par le DG Insee (généraliste), animation du réseau des chefs SSM 
        (thématiques)
+
+  * _Engagement sur la qualité de la statistique publique_
+     * Les SSM assurent en continu la gestion de la qualité de leurs produits, de leurs processus statistiques et du
+       fonctionnement de leur institution
+     * En application du CBP, ils s'engagent à renforcer leur politique qualité et à respecter les lignes directrices 
+       qualité validées par le Comité de programme statistique en 2017
+     * Le but est la satisfaction des besoins utilisateurs, la qualité des statistiques produites et la maîtrise des 
+       risques pesant sur la production statistique
+
+  * _Responsabilités liées à la production de statistiques européennes_
+     * Autorité nationale statistique : producteur de statistiques européennes définies par des textes législatifs et 
+       réglementaires de l'Union européenne 
+     * les SSM concernés sont MOA des statistiques européennes produites dans ce cadre et garantissent leur qualité
 
 **3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
 
