@@ -19,8 +19,8 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
        procédures idoines (garde-fous)
      * la mise en place de procédures pour respecter le secret statistique
      * l'impartialité et l'objectivité : professionnalisme, information non biaisée, transparence-vis à-vis des 
-       utilisateurs tous mis sur un pied d'égalité, transparence sur les méthodes, leurs modifications, les révisions, le 
-       calendrier etc.
+       utilisateurs tous mis sur un pied d'égalité, transparence sur les méthodes, leurs modifications, les 
+       révisions, le calendrier etc.
 
   * _Participation aux actions de coordination du SSP_
      * Coordination assurée par l'Insee sur divers sujets d'intérêt commun à l'ensemble du SSP, de nature stratégique 
