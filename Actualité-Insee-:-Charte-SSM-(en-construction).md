@@ -27,6 +27,12 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
        ou technique
      * Liés à l'actualité législative (FR, UE, ONU), audits gestion RH, évolution d'outils de prod ou de diffusion
        statistique
+     * Cette coordination consiste à programmer et à répartir les travauxc statistiques en réponse à la demande 
+       sociale, à décider des projets collaboratifs à mener, à traiter les questions européennes d'intérêt commun, 
+       notamment la conformité au CBP, et organiser la coordination des programmes de publications des études
+     * SSM peuvent alimenter le site de l'insee (insee.fr)
+     * Comité du programme statistique présidé par le DG Insee (généraliste), animation du réseau des chefs SSM 
+       (thématiques)
 
 **3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
 
