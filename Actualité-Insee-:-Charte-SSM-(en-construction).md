@@ -59,11 +59,18 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
 
   * _Conditions d’exercice spécifiques_
     * SSM peuvent recruter parmi les corps de l'Insee, grand degré de mobilité entre Insee et SSM, ces allers-retours sont 
-      censés être neutres pour l'agent Insee en terme decarrière ou les droits en formation
+      censés être neutres pour l'agent Insee en termes de carrière ou les droits en formation
     * L'encadrement SSM assuré par des agents Insee de manière substantielle; le chef SSM (ou à défaut l'adjoint) doit 
       être Insee, l'ASP se prononce sur sa nomination
     * Le SSM doit être informé des politiques menées et à venir au sein de leur ministère afin d'anticiper et de répondre 
       au mieux aux demandes émanant des administrations de tutelle
+    * Les besoins des SSM sont pris en compte lors de l'élaboration et des modifications des systèmes d'information 
+      administratifs de leur domaine de compétence : référentiels communs en termes de nomenclatures, de concepts et de 
+      répertoires qui sont à la base des fichiers administratifs
+    * L'activité des SSM nécessite de sécuriser les données dont ils disposent, en particulier sur le stockage et les flux 
+      de données. Importance sur ce point de l'étanchéité entre les SSM et les autres services ministériels
+    * Principe d'indépendance et de transparence sur la diffusion des statistiques publiques par les SSM : le chef SSM est 
+      idéalement le seul responsable technique et éditorial de la publication et du calendrier
  
 
 **4. Le Rôle de l'ASP**
