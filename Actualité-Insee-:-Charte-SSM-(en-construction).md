@@ -49,13 +49,22 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
 
 **3. Les droits particuliers et les conditions d’exercice spécifiques des SSM**
   * _Accès privilégiés aux données_
-    * données administratives, collectées par l'Insee ou un autre SSM, de personnes morales de droit privé
-    * à des fins exclusives d'établissement de statistiques
-    * avis du Comité du secret statistique pour validité permanente de la transmission 
-    * cette disposition allège la charge pesant sur les répondants en utilisant les données déjà recueillies par d'autres 
+    * Données administratives, collectées par l'Insee ou un autre SSM, de personnes morales de droit privé
+    * À des fins exclusives d'établissement de statistiques
+    * Avis du Comité du secret statistique pour validité permanente de la transmission 
+    * Cette disposition allège la charge pesant sur les répondants en utilisant les données déjà recueillies par d'autres 
       administrations
     * SSM peuvent agréger plusieurs bases de données de différents types pour produire et diffuser en respectant le secret 
       statistique
+
+  * _Conditions d’exercice spécifiques_
+    * SSM peuvent recruter parmi les corps de l'Insee, grand degré de mobilité entre Insee et SSM, ces allers-retours sont 
+      censés être neutres pour l'agent Insee en terme decarrière ou les droits en formation
+    * L'encadrement SSM assuré par des agents Insee de manière substantielle; le chef SSM (ou à défaut l'adjoint) doit 
+      être Insee, l'ASP se prononce sur sa nomination
+    * Le SSM doit être informé des politiques menées et à venir au sein de leur ministère afin d'anticiper et de répondre 
+      au mieux aux demandes émanant des administrations de tutelle
+ 
 
 **4. Le Rôle de l'ASP**
 
