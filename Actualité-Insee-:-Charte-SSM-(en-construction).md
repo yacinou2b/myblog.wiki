@@ -74,7 +74,16 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
  
 
 **4. Le Rôle de l'ASP**
-
+    * C'est  une autorité indépendante instituée par la loi n°2008-776 du 4 août 2008 de modernisation de l’économie, 
+      modifiant la loi n°51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques
+    * Sa mission :  veiller au respect du principe d'indépendance professionnelle dans la conception, la production et la 
+      diffusion des statistiques publiques
+    * Elle a pour attributions la coordination des méthodes, des moyens et des travaux statistiques des administrations
+      publiques et des organismes privés subventionnés ou contrôlés par l’État.
+    * Avis requis pour reconnaître la qualité de SSM à un service ou pour faire évoluer ses missions
+    * Veille au bon respect du CBP
+    * Attribution la plus sensible : veiller à l'indépendance professionnelle, notamment lors de la nomination des chefs 
+      SSM et du DG Insee
 ---
 tags:
 - Actualité de l'Insee
