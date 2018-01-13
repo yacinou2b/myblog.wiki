@@ -74,6 +74,7 @@ Cette charte a été établie en 2017, pour communiquer sur ce qui fonde le SSP 
  
 
 **4. Le Rôle de l'ASP**
+
     * C'est  une autorité indépendante instituée par la loi n°2008-776 du 4 août 2008 de modernisation de l’économie, 
       modifiant la loi n°51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques
     * Sa mission :  veiller au respect du principe d'indépendance professionnelle dans la conception, la production et la 
