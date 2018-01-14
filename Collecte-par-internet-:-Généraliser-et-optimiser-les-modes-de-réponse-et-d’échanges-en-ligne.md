@@ -13,7 +13,7 @@ La volonté de moderniser les méthodes de collecte et de traitement des donnée
   * Faciliter l'utilisation des nouveaux outils : création d'un FAQ pour les enquêtés
   * 1 ménage sur trois a fait le choix d'internet, soit 31 tonnes de papier économisé
 
- * _Développer un outil dédié au recensement par Internet ou l'odyssée d'Omer _ 
+ * _Développer un outil dédié au recensement par Internet ou l'odyssée d'Omer_ 
 
 **2. Les obligations spécifiques des SSM, liées à leur appartenance au SSP**
   * _Respect du code de bonnes pratiques de la statistique européenne (CoP)_
