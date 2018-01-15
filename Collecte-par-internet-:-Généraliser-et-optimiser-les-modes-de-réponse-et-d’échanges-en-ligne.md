@@ -13,10 +13,21 @@ La volonté de moderniser les méthodes de collecte et de traitement des donnée
     * Faciliter l'utilisation des nouveaux outils : création d'un FAQ pour les enquêtés
     * 1 ménage sur trois a fait le choix d'internet, soit 31 tonnes de papier économisé
 
- * _Développer un outil dédié au recensement par Internet ou l'odyssée d'Omer_ 
+ * _Développer un outil dédié au recensement par Internet ou l'odyssée d'Omer_
+    * Développé par le CNIP depuis 2012 par 6 développeurs : réalisation du questionnaire internet et de l'application 
+      dédiée au suivi de la collecte par tous les acteurs du recensement
+    * Déploiement progressif de 2012 à 2015
+    * Envoi d'un SMS deux fois par jour aux agents recenseurs pour les prévenir de l'avancement de la collecte en ligne
+    * 50 000 réponses par internet enregistrées dès le premier jour, des pics de connexions jusqu'à 10 000 par heure
 
 **2. COLTRANE**
- 
+ * Historique : premières enquêtes en ligne au début des années 2000
+ * L’Insee généralise la possibilité de répondre en ligne via une adresse web unique.
+ * COLTRANE vise à rassembler sous un même portail toutes les enquêtes auprès des entreprises.
+ * Objectifs : généraliser et uniformiser les enquêtes en ligne
+ * Objectifs : offir un point d'accès unique aux entreprises (un compte de connexion unique)
+ * Effets escomptés : faciliter la réponse et permettre aux entreprises de mieux identifier les enquêtes relevant de la SP
+ * Effets escomptés : amélioration de la qualité des données (contrôles de cohérences sur la saisie)
 ---
 tags:
 - Actualité de l'Insee
