@@ -24,10 +24,20 @@ La volonté de moderniser les méthodes de collecte et de traitement des donnée
  * Historique : premières enquêtes en ligne au début des années 2000
  * L’Insee généralise la possibilité de répondre en ligne via une adresse web unique.
  * COLTRANE vise à rassembler sous un même portail toutes les enquêtes auprès des entreprises.
- * Objectifs : généraliser et uniformiser les enquêtes en ligne
- * Objectifs : offir un point d'accès unique aux entreprises (un compte de connexion unique)
- * Effets escomptés : faciliter la réponse et permettre aux entreprises de mieux identifier les enquêtes relevant de la SP
- * Effets escomptés : amélioration de la qualité des données (contrôles de cohérences sur la saisie)
+ * Objectifs : 
+    * Généraliser et uniformiser les enquêtes en ligne
+    * Offir un point d'accès unique aux entreprises (un compte de connexion unique)
+    * Alléger la charge de travail des services enquêteurs : génération des questionnaires à partir des métadonnées, du 
+      courrier annonçant l'enquête et des relances, des questionnaires papiers etc.
+ * Effets escomptés : 
+    * Faciliter la réponse et permettre aux entreprises de mieux identifier les enquêtes relevant de la SP
+    * Amélioration de la qualité des données (contrôles de cohérences sur la saisie)
+    * Allègement de la charge de travail pour les services enquêteurs
+ * Premier bilan du déploiement : 
+    * En 2013, enquête ESA et enquête européenne sur l'innovation
+    * En 2015, ACEMO
+    * En 2017, une trentaine d'enquêtes disponibles sur Coltrane (Insee et SSP volontaires)
+
 ---
 tags:
 - Actualité de l'Insee
