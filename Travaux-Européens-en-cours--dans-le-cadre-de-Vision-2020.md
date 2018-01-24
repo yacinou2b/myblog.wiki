@@ -1,4 +1,4 @@
-## Divers travaux européens en cours
+### Divers travaux européens en cours
 
 * projet **ESBR** : le **répertoire européen des groupes** (EGR : _EuroGroup Register_) vise à harmoniser les données sur les entreprises
     * L'Insee avait piloté de 2009 à 2013 un ESSnet sur le **profilage des groupes** (_ESSNet profiling_).
