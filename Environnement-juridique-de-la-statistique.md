@@ -47,7 +47,7 @@
 * À noter :
     * la Nouvelle-Calédonie et la Polynésie exercent une compétence en matière de statistiques
     * à Wallis-et-Futuna, il y a un vide juridique
-    * une incertitude dans les Terres autrales et antarctiques (pas de population)
+    * une incertitude dans les Terres australes et antarctiques (pas de population)
     * la question se pose aussi pour Mayotte et Saint-Pierre-et-Miquelon
     * recensement classique à Mayotte
     
