@@ -3,7 +3,7 @@
 
 * estimations annuelles
 * basées sur des sources administratives (DADS, fichiers de la fonction publique, DSN)
-* application Estel depuis 2007
+* application Estel depuis 2007 (estimations d'emploi localisées)
 
 * estimations trimestrielles
 * basées sur les fichiers de l'Acoss
@@ -30,6 +30,6 @@
 * Des raisons compréhensibles (différences de champ, de personnes, de concepts) et d'autres non.
 ---
 date:   2016-04-14 15:51:41
+---
 tags:
 - Zonages d'étude
----
