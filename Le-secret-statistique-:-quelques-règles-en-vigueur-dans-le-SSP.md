@@ -19,7 +19,7 @@
 
 ### Dans les sources administratives
 
-* les règles sont différentes d'une source à l'aure
+* les règles sont différentes d'une source à l'autre
 * elles peuvent renforcer le secret statistique (11 personnes physiques pour les impôts, 5 pour les DADS)
 * les administrations sont **tenues** de céder les données
 
