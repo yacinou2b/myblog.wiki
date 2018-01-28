@@ -1,5 +1,3 @@
-## Les zonages d'étude
-
 ### Aire urbaine
 
 * ensemble de communes, **d'un seul tenant** et sans enclave, constitué d'un pôle urbain d'au moins **1 500 emplois** et par des communes dont au moins **40%** de la population travaille dans le pôle
