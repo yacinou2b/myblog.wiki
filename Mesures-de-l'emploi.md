@@ -29,7 +29,9 @@
 * Une mission IG s'intéresse aux écarts entre les estimations et les enquêtes : **5%**.
 * Des raisons compréhensibles (différences de champ, de personnes, de concepts) et d'autres non.
 ---
-date:   2016-04-14 15:51:41
+date:   2017-06-30 15:51:41
 ---
 tags:
+- Grandes opérations de l'Insee
+- Sources administratives
 - Zonages d'étude
