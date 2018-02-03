@@ -5,14 +5,29 @@ Le Code de bonnes pratiques de la statistique européenne expose les 15 principe
 
 Le Code de bonnes pratiques de la statistique européenne a été adopté par le Comité du programme statistique le 24 février 2005 et a été révisée par le Comité du système statistique européen en septembre 2011. Ce protocole s'adresse aux utilisateurs d'Eurostat, au personnel et aux partenaires dans la production des statistiques européennes.
 
+## Environnement institutionnel
 
 ### 1° Indépendance professionnelle
-### 1° Indépendance professionnelle
-### 1° Indépendance professionnelle
-### 1° Indépendance professionnelle
-### 1° Indépendance professionnelle
-### 1° Indépendance professionnelle
-### 1° Indépendance professionnelle
+### 2° Mandat pour la collecte des données
+### 3° Adéquation des ressources
+### 4° Engagement sur la qualité
+### 5° Secret statistique
+### 6° Impartialité et objectivité
+
+## Procédures statistiques 
+
+### 7° Méthodologie solide
+### 8° Procédures statistiques adaptées
+### 9° Charge non excessive pour les déclarants
+### 10° Rapport coût-efficacité
+### 11° Pertinence
+
+## Résultats 
+
+### 12° Exactitude et fiabilité
+### 13° Actualité et ponctualité
+### 14° Cohérence et comparabilité
+### 15° Accessibilité et clarté
 * sur les entreprises
     * chaque case doit contenir au moins 3 unités
     * aucune ne doit représenter 85%
