@@ -8,6 +8,14 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
 ## Environnement institutionnel
 
 ### 1° Indépendance professionnelle
+* Indépendance en regard des interventions politiques et autres interventions externes (lobbys privés) sur les processus 
+  de production et de diffusion
+* Le chef de l'autorité statistique est d'un rang hiérarchique suffisamment élevé pour lui permettre d'avoir des contacts 
+  à niveau au sein des administrations publiques. Il garantit l'indépendance de l'autorité statistique
+* Il appartient à l'autorité statistique de décider des méthodes, normes, procédures statistiques, contenu et date de 
+  diffusion
+* L'autorité statistique veille à publier son programme de travail et à communiquer sur les progrès établis
+
 ### 2° Mandat pour la collecte des données
 ### 3° Adéquation des ressources
 ### 4° Engagement sur la qualité
@@ -42,17 +50,6 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
     * l'info est disponible
     * en cas de possible rupture du secret stat, peser le pour et le contre
     * donnée forcément disponible en cas d'émission de substance en l'environnement
-
-### Dans les sources administratives
-
-* les règles sont différentes d'une source à l'autre
-* elles peuvent renforcer le secret statistique (11 personnes physiques pour les impôts, 5 pour les DADS)
-* les administrations sont **tenues** de céder les données
-
-### Les données de santé
-
-* seuls l'Insee et les SSM
-* traitements limités
 
 ---
 date:   2016-04-14 16:51:41
