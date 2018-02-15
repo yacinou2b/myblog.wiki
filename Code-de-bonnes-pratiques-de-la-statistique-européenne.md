@@ -19,24 +19,20 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
 * L'autorité statistique veille à publier son programme de travail et à communiquer sur les progrès établis
 
 ### 2° Mandat pour la collecte des données
- * Inscription dans le droit du mandat des autorités statistiques les habilitant à collecter des informations à des fins 
-   statistiques
+ * Inscription dans le droit du mandat des autorités statistiques les habilitant à collecter des informations à des   fins statistiques
  * La législation permet aux statisticiens d'exploiter des données administratives
  * Enquête peut être rendue obligatoire : en France via un passage au comité du Label du Cnis
 
 ### 3° Adéquation des ressources
  * Des ressources (humains, financières, informatiques) en adéquation aux besoins recensés
  * Utilisation efficiente des ressources, 
- * Mise en place de procédures d'évaluation des nouveaux besoins et inversement de la pertinence de maintenir certains 
-   besoins
+ * Mise en place de procédures d'évaluation des nouveaux besoins et inversement de la pertinence de maintenir certains besoins
 
 ### 4° Engagement sur la qualité
- * Définition d'une politique de qualité, qui nécessite une structure organisationnelle pour être implémenter et qui doit 
-   être portée à la connaissance du publique
+ * Définition d'une politique de qualité, qui nécessite une structure organisationnelle pour être implémenter et qui  doit être portée à la connaissance du publique
  * Vérification des processus de production statistique est planifiée et effectuée à échéance régulière, rapports 
    effectués à partir d'éléments objectifs
- * Attention particulière sur les principales productions statistiques, évaluation de la qualité éventuellement faite par 
-   des experts extérieurs
+ * Attention particulière sur les principales productions statistiques, évaluation de la qualité éventuellement faite par des experts extérieurs
 
 ### 5° Secret statistique
 ### 6° Impartialité et objectivité
