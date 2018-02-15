@@ -29,13 +29,23 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
  * Mise en place de procédures d'évaluation des nouveaux besoins et inversement de la pertinence de maintenir certains besoins
 
 ### 4° Engagement sur la qualité
- * Définition d'une politique de qualité, qui nécessite une structure organisationnelle pour être implémenter et qui  doit être portée à la connaissance du publique
+ * Définition d'une politique de qualité, qui nécessite une structure organisationnelle pour être implémentée et qui  doit être portée à la connaissance du publique
  * Vérification des processus de production statistique est planifiée et effectuée à échéance régulière, rapports 
    effectués à partir d'éléments objectifs
  * Attention particulière sur les principales productions statistiques, évaluation de la qualité éventuellement faite par des experts extérieurs
 
 ### 5° Secret statistique
+ * Garanti par le droit, les statisticiens signent un engagement de confidentialité à leur entrée en fonction. Des   sanctions pénales sont prévues en cas d'infraction délibérée à cette règle
+ * Des lignes directrices et des instructions sont communiquées aux statisticien pour l'application du secret statistique dans les processus de production et de diffusion des données : elles sont également portées à la connaissance du public
+ * Le secret statistique nécessite également l'établissement de dispositions techniques, matérielles et organisationnelles pour garantir la sécurité et l'intégrité des bases de données statistiques
+ * Protocoles stricts établis dans le cas de la mise à disposition de microdonnées statistiques à des fins de recherche
+
 ### 6° Impartialité et objectivité
+ * Indépendance scientifique et objectivité : les choix (sources, méthodes de production, diffusion) sont guidés uniquement par des considérations statistiques
+ * Les méthodes et procédures suivies sont portées à la connaissance du public
+ * Professionnalisme : détection et correction dans les délais les plus rapides des erreurs
+ * Transparence : les utilisateurs sont prévenus à l'avance de toutes les modifications et révisions d'envergure, des dates de parution des statistiques
+ * Utilisateurs sur un pied d'égalité : Accès aux publication au même moment et dans les mêmes conditions
 
 ## Procédures statistiques 
 
