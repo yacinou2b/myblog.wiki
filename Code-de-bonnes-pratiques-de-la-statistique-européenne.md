@@ -50,6 +50,10 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
 ## 2e partie : Procédures statistiques 
 
 ### 7° Méthodologie solide
+ * Procédures adéquates : un cadre méthodologique conformes aux standards d'exigence européen, application cohérente des concepts, des définitions et des nomenclatures standard, les nomenclatures nationales devant concorder avec les nomenclatures européennes, répertoire d'entreprises et bases de sondages des enquêtes démographiques régulièrement évaluéees et corrigées si nécessaire.
+ * Compétences adéquates : recruteùment parmi les diplômés des disciplines universitaires pertinentes et mise en place de formations professionnelles continues
+ * Outils adéquats : coopération avec la communauté scientifique pour améliorer la méthodologie, l’efficacité des méthodes employées et encourager l'utilisation des meilleurs outils si possibles
+
 ### 8° Procédures statistiques adaptées
 ### 9° Charge non excessive pour les déclarants
 ### 10° Rapport coût-efficacité
