@@ -55,10 +55,16 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
  * Outils adéquats : coopération avec la communauté scientifique pour améliorer la méthodologie, l’efficacité des méthodes employées et encourager l'utilisation des meilleurs outils si possibles
 
 ### 8° Procédures statistiques adaptées
- * pour les bases administratives, définitions et concepts utilisés à des fins administratives sont une bonne approximation de ceux employés en statistique
- * Pour des enquêtes statistiques :
+ * pour les bases administratives :
+   * définitions et concepts utilisés à des fins administratives sont une bonne approximation de ceux employés en statistique
+   * les autorités statistiques participent à leur conception pour les rendre plus adpatées aux besoins de la statistique et coopèrent avec les détenteurs pour s'assurer de la qualité des données
+   * accords conclus avec les détenteurs de données administratives pour signifier l'engagement commun à utiliser ces données à des fins statistiques
+ * pour des enquêtes statistiques :
    * questionnaires testés avant collecte des données 
-   * conception des enquêtes, sélection des échantillons et méthodes d'imputation repose sur des méthodologies    solides
+   * conception des enquêtes, sélection des échantillons et méthodes d'estimation repose sur des méthodologies    solides
+ * collecte, entrée des données et codification sont examinées systématiquement et font si besoin est l'objet de correction
+ * Méthodes appropriées pour l'imputation et l'apurement et régulièrement contrôlées
+ * Procédures normalisées, bien établies et transparentes pour les révisions
 
 ### 9° Charge non excessive pour les déclarants
 ### 10° Rapport coût-efficacité
