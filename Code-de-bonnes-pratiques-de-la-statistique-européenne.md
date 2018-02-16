@@ -80,7 +80,7 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
  * Tout est fait pour privilégier l'exploitation des sources administratives aux enquêtes directes
  * Solutions normalisées pour améliorer l'efficacité et l'efficience
 
-## Résultats
+## 3e partie : Résultats
 
 ### 11° Pertinence
  * La pertinence passe par la mise oeuvre de procédures qui permettent de
