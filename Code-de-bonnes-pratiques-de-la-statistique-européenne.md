@@ -110,7 +110,14 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
  * Comparabilité transnationale grâce à des échanges réguliers et des études méthodologiques au niveau européen
 
 ### 15° Accessibilité et clarté
-
+ * Présentées sous une manière claire et compréhensible : 
+   * archivées, aisément interpératables et comparables
+ * Diffusées d'une manière pratique et adaptées, en particulier via les TIC
+ * Disponibles et accessibles pour tous : 
+   * accès aux microdonnées autorisé à des fins de recherche
+   * analyuses spécifiques sur demande possibles et le public est informé
+   * utilisateurs informés des sources, des méthdodologies employées pour la production et de la qualité des résulats
+ * Accompagnés de métadonnées et d'explications
 ---
 date:   2018-02-16 16:51:41
 
