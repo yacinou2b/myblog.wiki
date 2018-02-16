@@ -83,34 +83,37 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
 ## Résultats
 
 ### 11° Pertinence
- * La pertinence passe par la mise oeuvre de procédure qui permettent de
-    * consulter les utilisateurs
+ * La pertinence passe par la mise oeuvre de procédures qui permettent de
+    * consulter à intervalles réguliers les utilisateurs quant à leur satisfaction
     * vérifier la pertinence et l'utilité des statistiques actuelles
-    * Anticiper et examiner les beoins nouveaux et leurs priorités 
+    * Anticiper et examiner les beoins nouveaux et leurs priorités
+ * les beosins prioritaires doivent apparaître en première place sur les programmes de travail
+
 ### 12° Exactitude et fiabilité
+ * Les statistiques européennes reflètent la réalité de manière exacte et fiable :
+   * Évaluation et validation des données collectées, résultats intermédiaires et productions statistiques
+   * Analyse et documentation des erreurs d'échantillonnage, de non échantillonnage et des révisions
+
 ### 13° Actualité et ponctualité
+ * Diffusion en temps utile :
+   * degré d'actualisation répond aux normes et nomenclatures transnationales
+   * Périodicité en phase avec les besoins des utilisateurs
+   * Si utiles et méthodologiquement acceptables, des résultats préliminaires peuvent être diffusés
+ * Aux moments prévus :
+   * Horaires standardisés de diffusion portées à la connaissance du public
+   * Un décalage doit être annoncé en avance, expliqué et une nouvelle date est fixée
+
 ### 14° Cohérence et comparabilité
+ * Cohérence interne et temporelle (période raisonnable) des statistiques
+ * Normes communes dans les différentes enquêtes et sources (champ, définition, unités, nomenclatures)
+ * Statistiques provenant de différentes sources et de périodicité différente sont comparées et conciliées
+ * Comparabilité transnationale grâce à des échanges réguliers et des études méthodologiques au niveau européen
+
 ### 15° Accessibilité et clarté
-* sur les entreprises
-    * chaque case doit contenir au moins 3 unités
-    * aucune ne doit représenter 85%
-    * données libérées après 25 ans
-    * dérogation possible par le **comité du secret**
-* sur les ménages
-    * il doit être impossible d'identifier un individu
-    * accès possible aux chercheurs et aux SSM
-    * accès possible aux données non anonymisées après avis du **comité du secret**
-    * données libérées après 75 ans ou 25 ans après la mort
-* sur l'environnement
-    * l'info est disponible
-    * en cas de possible rupture du secret stat, peser le pour et le contre
-    * donnée forcément disponible en cas d'émission de substance en l'environnement
 
 ---
-date:   2016-04-14 16:51:41
+date:   2018-02-16 16:51:41
 
 ---
 tags:
-- Secret statistique
-- Sources administratives
-- Environnement juridique de la statistique
+- Environnement européen de la statistique
