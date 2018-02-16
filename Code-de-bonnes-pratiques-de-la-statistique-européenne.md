@@ -67,11 +67,26 @@ Le Code de bonnes pratiques de la statistique européenne a été adopté par le
  * Procédures normalisées, bien établies et transparentes pour les révisions
 
 ### 9° Charge non excessive pour les déclarants
+ * Étendue et détail des demandes se limitent au nécessaire
+ * Charge de réponse répartie de manière aussi homogène que possible sur la population d'intérêt
+ * Les informations demandées aux entreprises doivent être aisément disponibles (dans leurs comptes ou SI) et transmission si possible par voie électronique
+ * Recours autant que possible aux données administratives
+ * Partage de données entre les autorités statistiques
+ * Établissement de liens entre les sources (i.e clés d'appariement)
+ 
 ### 10° Rapport coût-efficacité
+ * Ressources allouées aux autorités statistiques font l'objet d'audits internes et externes
+ * Optimisation de l'utilisation des TIC dans les procédures de collecte, production, diffusion
+ * Tout est fait pour privilégier l'exploitation des sources administratives aux enquêtes directes
+ * Solutions normalisées pour améliorer l'efficacité et l'efficience
+
+## Résultats
+
 ### 11° Pertinence
-
-## Résultats 
-
+ * La pertinence passe par la mise oeuvre de procédure qui permettent de
+    * consulter les utilisateurs
+    * vérifier la pertinence et l'utilité des statistiques actuelles
+    * Anticiper et examiner les beoins nouveaux et leurs priorités 
 ### 12° Exactitude et fiabilité
 ### 13° Actualité et ponctualité
 ### 14° Cohérence et comparabilité
