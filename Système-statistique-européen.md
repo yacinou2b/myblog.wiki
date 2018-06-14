@@ -13,6 +13,11 @@
 * Programme annuel, développement ultérieur du CBP, réduction du fardeau des enquêtes, priorisation des projets etc.
 
 ### ESS Partnership Group (PG)
+* Quatre fois par an
+* Groupe de 10 DG INS qui ont pour mission de pousser le plus loin possible le développement du SSE, en s'assurant notamment du fonctionnement effectif du comité SSE
+* Importante mission de conseil au sein du SSE, en identifiant les problèmes fondamentaux pour les membres du SSE
+* Contribue au développement des politiques stratégiques du SSE
+* Coordination, coopération, planification, échange d'informations, aplanissement des contentieux, vecteur de projet 
 ---
 Tags:
 - Actualité européenne
